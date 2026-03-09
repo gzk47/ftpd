@@ -257,7 +257,7 @@ if(NINTENDO_SWITCH)
 	)
 
 	nx_generate_nacp(${FTPD_TARGET}.nacp
-		NAME "${PROJECT_NAME} 11th Anniversary Edition"
+		NAME "${PROJECT_NAME}"
 		AUTHOR "(c) 2026 Michael Theall, Dave Murphy, TuxSH, gzk_47"
 		VERSION "${PROJECT_VERSION}${FTPD_PATCH}"
 	)
